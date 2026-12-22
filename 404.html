@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <title>Stránka nenájdená — Zvarmont Trnava</title>
+    <link rel="icon" href="img/logo_small.png" type="image/x-icon">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <meta name="theme-color" content="#161616">
+
+    <link rel="stylesheet" href="fonts/fonts.css">
+
+    <style>
+        :root {
+            --accent: #f8b400;
+            --accent-hover: #ffc524;
+            --bg: #161616;
+            --text: #d6d6d6;
+            --white: #fff;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: "Inter", system-ui, sans-serif;
+            font-size: 17px;
+            line-height: 1.7;
+            color: var(--text);
+            background: var(--bg);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 2rem;
+            -webkit-font-smoothing: antialiased;
+        }
+        .box img { width: 200px; margin: 0 auto 2.5rem; }
+        h1 {
+            font-family: "Barlow Condensed", sans-serif;
+            color: var(--white);
+            text-transform: uppercase;
+            letter-spacing: 0.02em;
+            line-height: 1.1;
+            font-size: clamp(2.2rem, 6vw, 3.4rem);
+            margin-bottom: 1rem;
+        }
+        h1 em { font-style: normal; color: var(--accent); }
+        p { max-width: 420px; margin: 0 auto 2.25rem; }
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            padding: 0.9rem 1.9rem;
+            border-radius: 100px;
+            background: var(--accent);
+            color: #1a1a1a;
+            text-decoration: none;
+            transition: transform 0.2s, background 0.2s;
+        }
+        .btn:hover { transform: translateY(-2px); background: var(--accent-hover); }
+    </style>
+</head>
+<body>
+<div class="box">
+    <img src="img/logo_zvarmont.png" alt="Zvarmont logo">
+    <h1>Stránka <em>nenájdená</em></h1>
+    <p>Táto adresa neexistuje alebo bola presunutá. Všetko podstatné nájdete na hlavnej stránke.</p>
+    <a href="/" class="btn">Späť na úvod</a>
+</div>
+</body>
+</html>

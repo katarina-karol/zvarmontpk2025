@@ -7,12 +7,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <meta name="description" content="Zvarmont Trnava — výroba, montáž a opravy kovových plotov, brán, zábradlí, oceľových konštrukcií a dverí. Zváranie a kovovýroba pre Trnavu a okolie (Trnavský kraj) už od roku 1994.">
-    <meta name="keywords" content="zvarmont, zvarmont trnava, kovovýroba trnava, ploty trnava, brány trnava, zábradlia, kovové konštrukcie, oceľové haly, opravy kovov, montáž kovových výrobkov, zváranie, zámočníctvo trnava">
+    <meta name="theme-color" content="#161616">
     <link rel="canonical" href="https://zvarmontpk.com/">
 
-    <meta property="og:title" content="zvarmontpk.com">
+    <meta property="og:title" content="Zvarmont — kovové ploty, brány, zábradlia a konštrukcie | Trnava">
     <meta property="og:description" content="Zvarmont - výroba, montáž a opravy kovových plotov, brán, zábradlí, konštrukcií a dverí. Špeciálne služby v spracovaní a údržbe kovov.">
-    <meta property="og:image" content="img/logo_zvarmont_square.png">
+    <meta property="og:image" content="https://zvarmontpk.com/img/logo_zvarmont_square.png">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://zvarmontpk.com">
     <meta property="og:locale" content="sk_SK">
@@ -46,6 +46,9 @@
         "knowsAbout": ["kovové ploty", "brány", "zábradlia", "oceľové konštrukcie", "zváranie", "kovovýroba"]
     }
     </script>
+
+    <!-- Hero fotka je LCP element — preload, aby sa nečakalo na parsovanie CSS -->
+    <link rel="preload" href="img/welding_zvarmont.webp" as="image" type="image/webp" fetchpriority="high">
 
     <!-- Fonty: Inter + Barlow Condensed — oba SIL Open Font License, self-hostované (žiadne externé požiadavky) -->
     <link rel="preload" href="fonts/inter-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
@@ -120,6 +123,12 @@
         .section-head h2 {
             font-size: clamp(2.1rem, 4.5vw, 3rem);
             font-weight: 700;
+        }
+        .section-head .sub {
+            margin-top: 0.75rem;
+            max-width: 520px;
+            color: var(--text-dim);
+            font-size: 0.97rem;
         }
 
         /* ===== Navbar ===== */
@@ -202,7 +211,7 @@
             min-height: 78vh;
             display: flex;
             align-items: center;
-            background: url("img/welding_zvarmont.jpg") center/cover no-repeat;
+            background: url("img/welding_zvarmont.webp") center/cover no-repeat;
             padding: 2rem 0 3rem;
         }
         .hero::before {
@@ -567,8 +576,8 @@
             <h1>Profesionálne riešenia<br>pre vaše <em>oceľové</em> potreby</h1>
             <p>Oceľové konštrukcie a doplnky: výroba, montáž, opravy a špeciálne služby v spracovaní kovov.</p>
             <div class="hero-actions">
-                <a href="#contact" class="btn btn-solid">Kontaktujte nás</a>
-                <a href="#services" class="btn btn-ghost">Naše služby</a>
+                <a href="tel:+421905418133" class="btn btn-solid"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.08 4.18 2 2 0 0 1 4.06 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>0905 418 133</a>
+                <a href="#contact" class="btn btn-ghost">Napíšte nám</a>
             </div>
         </div>
     </div>
@@ -598,7 +607,7 @@
                 <p>Od roku 1998 sme prestúpili do druhej prevádzky v Trnave, kde pôsobíme dodnes. Začali sme s menšími prácami, neskôr sme sa pustili do zložitejších celkov. Dnes máme vybudovanú pomerne rozsiahlu klientelu, o čom svedčia aj referenčné práce a stavby.</p>
             </div>
             <div class="about-media reveal">
-                <img src="img/brana_zvar_mont.jpg" alt="Kovová brána Zvarmont" width="1000" height="563" loading="lazy">
+                <img src="img/brana_zvar_mont.webp" alt="Čierna dvojkrídlová kovová brána s diagonálnou mriežkou pred rodinným domom — výroba Zvarmont" width="1000" height="563" loading="lazy">
             </div>
         </div>
     </div>
@@ -656,18 +665,18 @@
             <h2>Ukážky našej práce</h2>
         </div>
         <div class="gallery-grid" id="gallery">
-            <a href="img/carousel/1.jpg" class="reveal"><img src="img/carousel/1.jpg" alt="Kovová brána" loading="lazy"></a>
-            <a href="img/carousel/2.jpg" class="reveal"><img src="img/carousel/2.jpg" alt="Kovový plot" loading="lazy"></a>
-            <a href="img/carousel/3.jpg" class="reveal"><img src="img/carousel/3.jpg" alt="Zábradlie" loading="lazy"></a>
-            <a href="img/carousel/4.jpg" class="reveal"><img src="img/carousel/4.jpg" alt="Oceľová konštrukcia" loading="lazy"></a>
-            <a href="img/carousel/5.jpg" class="reveal"><img src="img/carousel/5.jpg" alt="Kovové dvere" loading="lazy"></a>
-            <a href="img/carousel/6.jpg" class="reveal"><img src="img/carousel/6.jpg" alt="Kovový výrobok" loading="lazy"></a>
-            <a href="img/carousel/7.jpg" class="reveal"><img src="img/carousel/7.jpg" alt="Zámočnícky výrobok" loading="lazy"></a>
-            <a href="img/carousel/8.jpg" class="reveal"><img src="img/carousel/8.jpg" alt="Oplotenie" loading="lazy"></a>
-            <a href="img/carousel/9.jpg" class="reveal"><img src="img/carousel/9.jpg" alt="Prístrešok" loading="lazy"></a>
-            <a href="img/carousel/10.jpg" class="reveal"><img src="img/carousel/10.jpg" alt="Kontajner" loading="lazy"></a>
-            <a href="img/carousel/11.jpg" class="reveal"><img src="img/carousel/11.jpg" alt="Mreže" loading="lazy"></a>
-            <a href="img/brana_zvar_mont.jpg" class="reveal gallery-extra"><img src="img/brana_zvar_mont.jpg" alt="Kovová brána Zvarmont" loading="lazy"></a>
+            <a href="img/carousel/1.webp" class="reveal"><img src="img/carousel/1.webp" alt="Oblúkový prístrešok nad vchodom budovy s polykarbonátovou krytinou" loading="lazy"></a>
+            <a href="img/carousel/2.webp" class="reveal"><img src="img/carousel/2.webp" alt="Kovové tyčkové zábradlie balkóna bytového domu" loading="lazy"></a>
+            <a href="img/carousel/3.webp" class="reveal"><img src="img/carousel/3.webp" alt="Posuvná brána a bránka s výplňou z ťahokovu pri rodinnom dome" loading="lazy"></a>
+            <a href="img/carousel/4.webp" class="reveal"><img src="img/carousel/4.webp" alt="Oceľový prístrešok pre dve autá pri rodinnom dome" loading="lazy"></a>
+            <a href="img/carousel/5.webp" class="reveal"><img src="img/carousel/5.webp" alt="Kované balkónové zábradlie rodinného domu s tvarovanými prútmi" loading="lazy"></a>
+            <a href="img/carousel/6.webp" class="reveal"><img src="img/carousel/6.webp" alt="Balkónové zábradlie s nepriehľadnou výplňou na bytovom dome" loading="lazy"></a>
+            <a href="img/carousel/7.webp" class="reveal"><img src="img/carousel/7.webp" alt="Moderná oceľová vstupná brána s bránkou a mriežkovanými prvkami" loading="lazy"></a>
+            <a href="img/carousel/8.webp" class="reveal"><img src="img/carousel/8.webp" alt="Posuvná brána s kovovou výplňou z ťahokovu" loading="lazy"></a>
+            <a href="img/carousel/9.webp" class="reveal"><img src="img/carousel/9.webp" alt="Čierna posuvná brána a bránka moderného rodinného domu" loading="lazy"></a>
+            <a href="img/carousel/10.webp" class="reveal"><img src="img/carousel/10.webp" alt="Zelený oblúkový prístrešok nad vstupom do budovy" loading="lazy"></a>
+            <a href="img/carousel/11.webp" class="reveal"><img src="img/carousel/11.webp" alt="Dvojkrídlová oceľová brána s mriežkou a automatickým pohonom" loading="lazy"></a>
+            <a href="img/brana_zvar_mont.webp" class="reveal gallery-extra"><img src="img/brana_zvar_mont.webp" alt="Čierna dvojkrídlová brána s diagonálnou mriežkou pred rodinným domom" loading="lazy"></a>
         </div>
     </div>
 </section>
@@ -686,6 +695,7 @@
         <div class="section-head reveal">
             <span class="kicker">Kontakt</span>
             <h2>Ozvite sa nám</h2>
+            <p class="sub">Nemáme pevné otváracie hodiny — zavolajte nám alebo napíšte e-mail a dohodneme si termín, ktorý vám vyhovuje.</p>
         </div>
         <div class="contact-grid">
             <div class="reveal">
@@ -751,28 +761,44 @@
     const lbImg = document.getElementById('lbImg');
     const items = [...document.querySelectorAll('#gallery a')];
     let current = 0;
+    let lastTrigger = null;
 
     function show(i) {
         current = (i + items.length) % items.length;
         lbImg.src = items[current].href;
         lbImg.alt = items[current].querySelector('img').alt;
-        lightbox.classList.add('open');
+        if (!lightbox.classList.contains('open')) {
+            lightbox.classList.add('open');
+            document.getElementById('lbClose').focus();
+        }
+    }
+    function closeLightbox() {
+        lightbox.classList.remove('open');
+        if (lastTrigger) lastTrigger.focus();
     }
     items.forEach((a, i) => a.addEventListener('click', e => {
         e.preventDefault();
+        lastTrigger = a;
         show(i);
     }));
-    document.getElementById('lbClose').addEventListener('click', () => lightbox.classList.remove('open'));
+    document.getElementById('lbClose').addEventListener('click', closeLightbox);
     document.getElementById('lbPrev').addEventListener('click', () => show(current - 1));
     document.getElementById('lbNext').addEventListener('click', () => show(current + 1));
     lightbox.addEventListener('click', e => {
-        if (e.target === lightbox) lightbox.classList.remove('open');
+        if (e.target === lightbox) closeLightbox();
     });
     addEventListener('keydown', e => {
         if (!lightbox.classList.contains('open')) return;
-        if (e.key === 'Escape') lightbox.classList.remove('open');
+        if (e.key === 'Escape') closeLightbox();
         if (e.key === 'ArrowLeft') show(current - 1);
         if (e.key === 'ArrowRight') show(current + 1);
+        if (e.key === 'Tab') {
+            // focus trap: klávesnica nesmie ujsť pod overlay
+            const focusable = [...lightbox.querySelectorAll('button')];
+            const first = focusable[0], last = focusable[focusable.length - 1];
+            if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+            else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+        }
     });
 
     document.getElementById('year').textContent = new Date().getFullYear();
